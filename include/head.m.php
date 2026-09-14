@@ -31,17 +31,17 @@
   <!-- <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' data: playd.com kt.recruiter.co.kr unpkg.com p.typekit.net use.typekit.net developers.kakao.com  *.facebook.com  connect.facebook.net developer.mozilla.org www.google.com img.stibee.com nsm.co.kr"> -->
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="keywords" content="PlayD"/>
-  <meta name="description" content="디지털 중심 종합광고대행사 플레이디는 고객 성장에 필요한 모든 마케팅 서비스를 제공합니다."/>  
+  <meta name="description" content="성과를 넘어 성장을 설계하는 AI 마케팅 파트너 플레이디 입니다."/>  
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="PlayD" />
   <meta property="og:keywords" content="PlayD" />
-  <meta property="og:description" content="디지털 중심 종합광고대행사 플레이디는 고객 성장에 필요한 모든 마케팅 서비스를 제공합니다." />
+  <meta property="og:description" content="성과를 넘어 성장을 설계하는 AI 마케팅 파트너 플레이디 입니다." />
   <meta property="og:url" content="https://www.playd.com" />
   <meta property="og:image" content="../assets/images/common/sns_share.jpg">
   <meta property="og:site_name" content="PlayD" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:description" content="디지털 중심 종합광고대행사 플레이디는 고객 성장에 필요한 모든 마케팅 서비스를 제공합니다." />
+  <meta name="twitter:description" content="성과를 넘어 성장을 설계하는 AI 마케팅 파트너 플레이디 입니다." />
   <meta name="twitter:title" content="PlayD" />
   <meta http-equiv="Cache-Control" content="No-Cache"/><!--230202-->
   <link rel="icon" href="../assets/images/common/favicon.png" sizes="32x32" />
