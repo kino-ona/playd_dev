@@ -1164,11 +1164,17 @@ function date_ym_select($date, $name='')
     }
     preg_match("/([0-9]{4})-([0-9]{2})/", $date, $m);
 
+    // 과거 글을 수정할 때도 항상 올해(±3년)까지는 선택 가능하도록 저장연도/올해 중 더 넓은 쪽을 기준으로 범위를 잡음
+    $cur_y = (int) date("Y");
+    $sel_y = (int) $m[1];
+    $y_from = min($sel_y, $cur_y) - 3;
+    $y_to   = max($sel_y, $cur_y) + 3;
+
     // 년
     $s .= "<select name='{$name}_y'>";
-    for ($i=$m['0']-3; $i<=$m['0']+3; $i++) {
+    for ($i=$y_from; $i<=$y_to; $i++) {
         $s .= "<option value='$i'";
-        if ($i == $m['0']) {
+        if ($i == $sel_y) {
             $s .= " selected";
         }
         $s .= ">$i";

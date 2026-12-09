@@ -167,7 +167,7 @@ else
     alert('제대로 된 값이 넘어오지 않았습니다.');
 
 // 해시태그 update
-if(count($_POST['br_word'] > 0)) {
+if (1) {
     // 해당 게시글 해시태그 전체 삭제
     $sql_del = " delete
                    from {$p1['t_board_recom_table']}
@@ -175,7 +175,7 @@ if(count($_POST['br_word'] > 0)) {
     sql_query($sql_del);
 
     // 검색 키워드 insert
-    for ($i=0; $i<count($_POST['br_word']); $i++) {
+    for ($i=0; $i<(is_array($_POST['br_word'] ?? null) ? count($_POST['br_word']) : 0); $i++) {
         $rec_word = $_POST['br_word'][$i];
         
         $sql_rec = " insert into {$p1['t_board_recom_table']}
